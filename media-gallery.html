@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A multimedia gallery with audio, video, maps, and images">
+    <title>Multimedia Gallery</title>
+</head>
+<body>
+
+    <!-- TODO 1: Page Header and Navigation -->
+    <header>
+        <h1>Multimedia Gallery</h1>
+
+        <nav aria-label="Gallery navigation">
+            <ul>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#map">Map</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- TODO 2: Audio Section -->
+        <section id="audio">
+            <h2>Audio Player</h2>
+
+            <figure>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                            type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+
+                <figcaption>Sample audio track - "Track Name"</figcaption>
+            </figure>
+        </section>
+
+        <!-- TODO 3: Video Section -->
+        <section id="video">
+            <h2>Video Player</h2>
+
+            <figure>
+                <video controls width="640"
+                       poster="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=640">
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                            type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+
+                <figcaption>Sample video - "Flower Video"</figcaption>
+            </figure>
+        </section>
+
+        <!-- TODO 4: Map Section -->
+        <section id="map">
+            <h2>Our Location</h2>
+
+            <figure>
+                <iframe
+                    src="https://www.google.com/maps?q=Al-Aqsa%20University%2C%20Gaza&output=embed"
+                    width="600"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    title="Map showing Al-Aqsa University">
+                </iframe>
+
+                <figcaption>Al-Aqsa University, Gaza, Palestine</figcaption>
+            </figure>
+        </section>
+
+        <!-- TODO 5: Image Gallery -->
+        <section id="gallery">
+            <h2>Image Gallery</h2>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+                     alt="A mountain landscape"
+                     width="400">
+                <figcaption>Image 1: Mountain landscape</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400"
+                     alt="A calm sea"
+                     width="400">
+                <figcaption>Image 2: Calm sea</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=400"
+                     alt="A green forest"
+                     width="400">
+                <figcaption>Image 3: Green forest</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=400"
+                     alt="A city at night"
+                     width="400">
+                <figcaption>Image 4: City at night</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <!-- TODO 6: Footer -->
+    <footer>
+        <p>&copy; 2026 Multimedia Gallery. All rights reserved.</p>
+
+        <address>
+            Created by <a href="mailto:student@alaqsa.edu.ps">Reem Awad</a>
+        </address>
+    </footer>
+
+</body>
+</html>
